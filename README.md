@@ -9,6 +9,18 @@
 - 已验证 OLED 显示、计数、复位与 DAP-LINK 断电恢复。
 - 版本：`v0.1-stage1-verified`。
 
+## 第三阶段：FreeRTOS 框架（已编译、待实测）
+
+- 工程：`code/stage3_freertos/Stage3_FreeRTOS.uvprojx`。
+- 说明：[stage3_freertos/README.md](code/stage3_freertos/README.md)。
+- 使用 OLED、计时及板载灯任务验证调度，无需新模块。温湿度模块到货后再补第二阶段。
+- 版本：`v0.2-stage3-build`。
+
+## 版本入口
+
+- [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
+- [第三阶段编译版](https://github.com/daojingyan231-bit/-/tree/v0.2-stage3-build)
+
 ## 使用环境
 
 STM32F103C8T6，Keil ARM Compiler 5；安装 STM32F1 芯片包。DAP-LINK 对应 CMSIS-DAP Debugger，连接方式 SWD。
