@@ -1,0 +1,32 @@
+# 用户指定：只上传源码、工程文件和简单说明。
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/code/
+
+# Keil 中间产物和本机调试/界面状态不上传。
+**/Objects/
+**/Listings/
+**/DebugConfig/
+*.uvoptx
+*.uvguix.*
+*.bak
+*.tmp
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.map
+*.hex
+*.log
+
+# 后续联网配置与凭据仅保留本地。
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+wifi_secrets.h

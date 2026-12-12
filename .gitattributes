@@ -1,0 +1,13 @@
+* text=auto
+*.c text
+*.h text
+*.s text
+*.md text
+*.uvprojx text
+*.uvoptx text
+*.json text
+*.log text
+*.hex text
+*.jpg binary
+*.png binary
+*.zip binary

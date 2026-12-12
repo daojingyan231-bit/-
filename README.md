@@ -1,0 +1,16 @@
+# STM32 空调红外控制与环境调温项目
+
+仓库保留源码、必要工程文件和简单说明。各阶段独立存放，版本通过 Git 提交和标签归档。
+
+## 第一阶段：OLED（已实物验收）
+
+- 工程：`code/stage1_oled/Stage1_OLED.uvprojx`。
+- 说明：[stage1_oled/README.md](code/stage1_oled/README.md)。
+- 已验证 OLED 显示、计数、复位与 DAP-LINK 断电恢复。
+- 版本：`v0.1-stage1-verified`。
+
+## 使用环境
+
+STM32F103C8T6，Keil ARM Compiler 5；安装 STM32F1 芯片包。DAP-LINK 对应 CMSIS-DAP Debugger，连接方式 SWD。
+
+照片、报告、规划、HEX、编译日志和临时文件只保存在本地项目，不上传。本仓库原有的实验 ZIP 保留不变。
