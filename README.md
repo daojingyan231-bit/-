@@ -16,18 +16,18 @@
 - 使用 OLED、计时及板载灯任务验证调度，无需新模块。温湿度模块到货后再补第二阶段。
 - 版本：`v0.3-stage3-verified`；此前编译版 `v0.2-stage3-build` 保留。
 
-## 第四阶段 A：内置 Flash（已编译、待实测）
+## 第四阶段 A：内置 Flash（启动次数存储基础已验收）
 
 - 工程：`code/stage4a_flash/Stage4A_Flash.uvprojx`。
 - 说明：[stage4a_flash/README.md](code/stage4a_flash/README.md)。
 - 保持现有接线，用启动次数验证写入、读回及断电保留；真实采集记录待模块到货后补齐。
-- 版本：`v0.4-stage4a-build`。
+- 版本：`v0.5-stage4a-verified`；此前编译版 `v0.4-stage4a-build` 保留。
 
 ## 版本入口
 
 - [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
 - [第三阶段已验收版](https://github.com/daojingyan231-bit/-/tree/v0.3-stage3-verified)
-- [第四阶段 A 编译版](https://github.com/daojingyan231-bit/-/tree/v0.4-stage4a-build)
+- [第四阶段 A 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.5-stage4a-verified)
 
 ## 使用环境
 
