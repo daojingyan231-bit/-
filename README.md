@@ -23,11 +23,20 @@
 - 保持现有接线，用启动次数验证写入、读回及断电保留；真实采集记录待模块到货后补齐。
 - 版本：`v0.5-stage4a-verified`；此前编译版 `v0.4-stage4a-build` 保留。
 
+## 第六阶段 A：红外接收（待实物验证）
+
+- 工程：`code/stage6a_ir_rx/Stage6A_IR_RX.uvprojx`。
+- 说明：[stage6a_ir_rx/README.md](code/stage6a_ir_rx/README.md)。
+- 保留前面已完成核心功能，新增原遥控器包络捕获；先核对 5V 来源再接线，不含红外发射或空调协议解码。
+- 版本：`v0.6-stage6a-build`，编译通过，尚未实物验收。
+
 ## 版本入口
 
 - [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
 - [第三阶段已验收版](https://github.com/daojingyan231-bit/-/tree/v0.3-stage3-verified)
 - [第四阶段 A 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.5-stage4a-verified)
+
+- [第六阶段 A 编译版](https://github.com/daojingyan231-bit/-/tree/v0.6-stage6a-build)
 
 ## 使用环境
 
