@@ -30,6 +30,13 @@
 - 保留前面已完成核心功能，新增原遥控器包络捕获；采用 DAP 5V 供接收板、原 3.3V 供主控与 OLED。接收响应、空闲稳定、运行指示、复位与断电恢复均已验收；不含发射或协议解码。
 - 版本：`v0.7-stage6a-verified`；此前编译版 `v0.6-stage6a-build` 保留。
 
+## 第六阶段 B1：红外发送自检（待实物验证）
+
+- 工程：`code/stage6b1_ir_tx/Stage6B1_IR_TX.uvprojx`。
+- 说明：[stage6b1_ir_tx/README.md](code/stage6b1_ir_tx/README.md)。
+- 保留此前功能，新增PA8载波／TIM3包络发送。上电延时5秒后试发5次固定实验包，以接收匹配检查光学链路；不包含格力开关机命令。
+- 版本：`v0.8-stage6b1-build`，编译和软件检查通过，实际收发待验证。
+
 ## 版本入口
 
 - [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
@@ -37,6 +44,8 @@
 - [第四阶段 A 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.5-stage4a-verified)
 
 - [第六阶段 A 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.7-stage6a-verified)
+
+- [第六阶段 B1 编译版](https://github.com/daojingyan231-bit/-/tree/v0.8-stage6b1-build)
 
 ## 使用环境
 
