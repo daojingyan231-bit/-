@@ -37,6 +37,13 @@
 - 保留此前功能，新增PA8载波／TIM3包络发送。上电延时5秒后试发5次固定实验包，五次均收到匹配，原接收、运行指示、复位与断电恢复正常；不包含格力开关机命令。
 - 版本：`v0.9-stage6b1-verified`；此前编译版 `v0.8-stage6b1-build` 保留。
 
+## 第六阶段 B2：格力原指令与手动开关机（待实物验证）
+
+- 工程：`code/stage6b2_gree/Stage6B2_Gree.uvprojx`。
+- 说明：[stage6b2_gree/README.md](code/stage6b2_gree/README.md)。
+- 保留前面功能，校验原遥控器Gree64候选帧，显示8字节并临时保留开／关两槽；A0／A1接GND单次发送相应原指令，无默认猜测码。具体YAD0F适配与空调执行待用户实测。
+- 版本：`v0.10-stage6b2-build`，编译及1613项协议／输入检查通过。
+
 ## 版本入口
 
 - [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
@@ -46,6 +53,8 @@
 - [第六阶段 A 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.7-stage6a-verified)
 
 - [第六阶段 B1 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.9-stage6b1-verified)
+
+- [第六阶段 B2 编译版](https://github.com/daojingyan231-bit/-/tree/v0.10-stage6b2-build)
 
 ## 使用环境
 
