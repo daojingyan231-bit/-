@@ -44,6 +44,13 @@
 - 保留前面功能，校验原遥控器Gree64候选帧，显示8字节并临时保留开／关两槽；A0／A1接GND单次发送相应原指令，无默认猜测码。具体YAD0F适配与空调执行待用户实测。
 - 版本：`v0.10-stage6b2-build`，编译及1613项协议／输入检查通过。
 
+## 格力波形诊断：原间隔回放与光学重收（待实物）
+
+- 工程：`code/stage6b2v_verify/Stage6B2V_Verify.uvprojx`。
+- 说明：[stage6b2v_verify/README.md](code/stage6b2v_verify/README.md)。
+- 保留B2功能，保存原包络时序供回放，手动发送后重收并逐字节比较，显示PASS／NONE／BAD／DIFF与时间差。不能用PASS代替精确载波测量或空调执行验证。
+- 版本：`v0.11-stage6b2v-build`，编译／新增463项软件检查通过，实际诊断待反馈。
+
 ## 版本入口
 
 - [第一阶段](https://github.com/daojingyan231-bit/-/tree/v0.1-stage1-verified)
@@ -55,6 +62,8 @@
 - [第六阶段 B1 已验收版](https://github.com/daojingyan231-bit/-/tree/v0.9-stage6b1-verified)
 
 - [第六阶段 B2 编译版](https://github.com/daojingyan231-bit/-/tree/v0.10-stage6b2-build)
+
+- [格力波形诊断编译版](https://github.com/daojingyan231-bit/-/tree/v0.11-stage6b2v-build)
 
 ## 使用环境
 
